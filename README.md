@@ -1,3 +1,5 @@
-# three-js-model-viewer
+# Three.js Model Viewer
 
-Three.js Model Viewer — browse 67 models from Joe's games, rendered live in three.js
+A viewer with game and model dropdowns covering 67 models built live by each game's own builder code. Exported from the Muse artifact `sushi-gallery-test`.
+
+Live: https://ckeisc.github.io/three-js-model-viewer/
