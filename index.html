@@ -496,7 +496,7 @@ function makeShrimpTexture(){
   /* Shrimp flesh: BRIGHT, LIGHT pink and solid — a pale
      blossom pink at the head deepening through bright
      bubblegum pink to a clear pink at the tail end, never
-     dark red (Joe, 2026-11-30: the previous gradient ran
+     dark red (2026-11-30: the previous gradient ran
      too dark red at the tail). The canvas X axis maps
      to the body's long side (head at left, tail at right),
      the Y axis to its width. Everything is soft and
@@ -628,7 +628,7 @@ function makeCaliTopTexture(){
      cucumber piece with seeds. The white portion — the
      rice ring and the pale field between the filling —
      stays CLEAN white in this colour map: NO grains are
-     drawn into the colour at all (Joe, 2026-11-30: the
+     drawn into the colour at all (2026-11-30: the
      drawn grains with their dark outlines and groove
      shadows made the top look DIRTY). The rice reads as
      rice purely from the BUMP map (makeCaliTopBumpTexture)
@@ -652,7 +652,7 @@ function makeCaliTopTexture(){
      pass painted ~900 outlined grains across this ring
      and ~430 more across the inner field, and the dark
      outlines and brown groove shadows read as DIRT on
-     the white rice (Joe, 2026-11-30). The white stays
+     the white rice (2026-11-30). The white stays
      clean here; the rice grain lives ONLY in the bump
      map, as relief under the lights. */
   /* the rice ring, dressed for the top-down view: a dense
@@ -719,7 +719,7 @@ function makeCaliTopBumpTexture(){
      relief companion to makeCaliTopTexture(), drawn to the
      same layout so the relief lines up with the painting.
      This bump map is now the ONLY rice texture on the top
-     (Joe, 2026-11-30): the colour map's white stays clean,
+     (2026-11-30): the colour map's white stays clean,
      and the rice reads as rice purely from this relief.
      Neutral grey is flat; the rice ring (radius ~192–256)
      carries individual grain bumps and raised tobiko dots,
@@ -730,8 +730,7 @@ function makeCaliTopBumpTexture(){
      shapes from the colour map, grown by a grain's
      half-length so no grain straddles a piece's edge), so
      the white field around the filling reads as rice while
-     the filling itself stays perfectly smooth (Joe,
-     2026-11-30: rice grain in the white area only, never
+     the filling itself stays perfectly smooth (2026-11-30: rice grain in the white area only, never
      in the filling, and soft — no sesame-like marks, no
      dark outlines, nothing dirty; relief only, the colour
      map's white stays clean as before).
@@ -774,7 +773,7 @@ function makeCaliTopBumpTexture(){
      grown by the grain's own half-length plus a small
      margin, so no grain lands on or straddles a piece:
      the filling stays perfectly smooth and clean.
-     STRENGTHENED (Joe, 2026-11-30): that pass still read
+     STRENGTHENED (2026-11-30): that pass still read
      COMPLETELY FLAT on his phone — the same failure the
      salmon rice bump had until it was exaggerated — so
      the field grains are now drawn at the rice bump
@@ -1450,14 +1449,14 @@ function makePlateMesh(p){
   } else if(p.type==="shrimp"){
     /* Shrimp (viewer only): a bump-mapped rice pillow (same
        grain texture, bumpScale 1.8) but SLIMMER than the
-       salmon / tuna pillow and base-tapered (Joe, 2026-11-30):
+       salmon / tuna pillow and base-tapered (2026-11-30):
        the full ellipsoid's lower half bellied out below the
        shrimp into a strange bump at the bottom, so this
        pillow is narrower in plan (scale 1.10 / 0.72 instead
        of 1.15 / 0.78) and its lower half is pulled steadily
        inward toward the base, so it meets the plate in a
        neat taper with no bottom bulge. NARROWED FURTHER
-       (Joe, 2026-11-30): the pillow still bulged far wider
+       (2026-11-30): the pillow still bulged far wider
        than the shrimp, so its z scale drops from 0.72 to
        0.53 — a z half-extent of ≈ 0.159 against the shrimp
        pair's span of ±0.141, i.e. only a small rim of rice
@@ -1529,7 +1528,7 @@ function makePlateMesh(p){
        through the flesh and up between the pair. The top
        now stays just below the undersides everywhere —
        seated contact, never poking through or between
-       the shrimp (Joe, 2026-11-30). The shrimp material
+       the shrimp (2026-11-30). The shrimp material
        is NOT touched: the fix is geometry only. */
     riceH.scale.set(1.10,0.40,0.53); riceH.position.y=0.128;
     riceH.castShadow=true; riceH.receiveShadow=true; g.add(riceH);
@@ -1607,7 +1606,7 @@ function makePlateMesh(p){
       map:shrimpTex, color:0xffffff, transparent:true, opacity:0.99,
       roughness:0.32, metalness:0, clearcoat:0.9, clearcoatRoughness:0.26,
       specularIntensity:0.9,
-      /* slight glow (Joe, 2026-11-30): a soft pink emissive
+      /* slight glow (2026-11-30): a soft pink emissive
          so the flesh glows gently against the dark stage —
          deliberately SLIGHT, well under the wasabi bomb's
          and ikura's glow, with the shrimp's own texture as
@@ -1645,7 +1644,7 @@ function makePlateMesh(p){
     /* two shrimp side by side on the one rice pillow: each
        narrowed in z so the pair fits, offset to either side
        of centre, with a slight outward splay. SEATING —
-       EXACT TOUCH, NO PRESS-IN (Joe, 2026-11-30): the pair
+       EXACT TOUCH, NO PRESS-IN (2026-11-30): the pair
        floated above the rice with a visible dark gap, so
        the gap was MEASURED from the geometry — the swept
        underside sampled densely against the rice ellipsoid:
@@ -1667,9 +1666,9 @@ function makePlateMesh(p){
        ≈ 0.014 clearance off the rice (verified: no band
        sample inside the rice ellipsoid, min rice-zone
        clearance 0.0138, same as before the seating).
-       SPACING AS IT WAS (Joe, 2026-11-30): an earlier
+       SPACING AS IT WAS (2026-11-30): an earlier
        pass in this build pushed the pair together to
-       close the gap between them; Joe said undo that —
+       close the gap between them; that was undone —
        do not push the two shrimp closer to each other.
        So the placement below is the ORIGINAL spacing
        exactly: centres at z ±0.080, z scale 0.64
@@ -1698,7 +1697,7 @@ function makePlateMesh(p){
     /* --- nori wrap band ---
        A closed loop around the middle of the nigiri
        (x ≈ -0.01), wide enough along x to read as the
-       photo's band. The loop HUGS TIGHT (Joe, 2026-11-30):
+       photo's band. The loop HUGS TIGHT (2026-11-30):
        the old plain ellipse (z ±0.255 at mid-height) stood
        visibly off the shrimp sides and the rice, so the
        loop is now a profile traced along the actual
@@ -1721,7 +1720,7 @@ function makePlateMesh(p){
        trace: the smooth curve sagged between the traced
        points by more than that and the rice poked
        through the band's front face in a white patch
-       at the lower middle (Joe, 2026-11-30, screenshot),
+       at the lower middle (2026-11-30, screenshot),
        so the flare is now traced with an extra point
        at y 0.170 and enough clearance that the band's
        front reads as uninterrupted dark seaweed. The
@@ -1881,11 +1880,11 @@ function makePlateMesh(p){
        eggs read as pearls of roe rather than plain beads.
        The heap layout is seeded, so it is the same on every
        load.
-       The heap is a DOUBLE portion (Joe, 2026-11-30): 38
+       The heap is a DOUBLE portion (2026-11-30): 38
        eggs in stacked, tightly packed layers that fill
        the cup wall to wall and cover the rice bed almost
        completely — from above you see roe, not rice. The
-       heap is FULL but does NOT overflow (Joe, 2026-11-30):
+       heap is FULL but does NOT overflow (2026-11-30):
        every egg stays inside the cup, nothing perches on
        or drapes over the nori rim and nothing spills onto
        the plate — just a generous dome contained by the
@@ -3308,7 +3307,7 @@ function pikEyePair(headW, headCY, frontZ, redEyes){
   [-1,1].forEach(function(s){
     if(redEyes){
       /* White Pikmin: big RED eyes, no white at all.
-         Non-reflective (Joe, 2026-12-04): MeshBasicMaterial is
+         Non-reflective (2026-12-04): MeshBasicMaterial is
          unlit, so the scene lights create no specular highlight
          or reflection on the eye at all. */
       var re=new THREE.Mesh(new THREE.SphereGeometry(0.145,16,12),
@@ -3318,9 +3317,9 @@ function pikEyePair(headW, headCY, frontZ, redEyes){
       var rp=new THREE.Mesh(new THREE.SphereGeometry(0.045,10,8),
         new THREE.MeshBasicMaterial({color:0x2a0608}));
       rp.position.set(s*headW*0.27, headCY-0.01, frontZ*0.92+0.095); g.add(rp);
-      /* No white highlight dot inside the pupil (Joe, 2026-12-04) */
+      /* No white highlight dot inside the pupil (2026-12-04) */
     } else {
-      /* Non-reflective eyes (Joe, 2026-12-04): MeshBasicMaterial
+      /* Non-reflective eyes (2026-12-04): MeshBasicMaterial
          is unlit, so there is no specular highlight / reflection
          on the white or the pupil — both read as flat solid colour. */
       var w=new THREE.Mesh(new THREE.SphereGeometry(0.135,16,12),
@@ -3330,7 +3329,7 @@ function pikEyePair(headW, headCY, frontZ, redEyes){
       var p=new THREE.Mesh(new THREE.SphereGeometry(0.066,12,10),
         new THREE.MeshBasicMaterial({color:0x14100e}));
       p.position.set(s*headW*0.31, headCY+0.02, frontZ+0.082); g.add(p);
-      /* No white highlight dot inside the black pupil (Joe, 2026-12-04) */
+      /* No white highlight dot inside the black pupil (2026-12-04) */
     }
   });
   return g;
@@ -3661,9 +3660,9 @@ function applyRig(g){
            rootY:J.pivotY };
 }
 /* ================================================================
-   BULBORB — the enemy, modelled to Joe's reference photo of the
+   BULBORB — the enemy, modelled to the reference photo of the
    figurine (2026-12-04): the body is TWO INTERSECTING OVALS
-   (Joe, 2026-12-04) — a large red oval for the rump / back and
+   (2026-12-04) — a large red oval for the rump / back and
    a smaller peachy-tan oval pushed well forward into it for
    the face / front, the two ellipsoid surfaces crossing with
    a visible intersection so the silhouette reads as two
